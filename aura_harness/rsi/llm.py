@@ -37,7 +37,7 @@ STRATS = ["head", *ALT_STRATS]
 # Proposer backends (AURA_LLM_PROVIDER = deepseek | minimax | mixed). Keys are only ever read from a key file at
 # request time; they are never logged, cached or put in the usage tally.
 MINIMAX_BASE_URL = "https://api.minimax.cn/v1"
-MINIMAX_MODEL = "MiniMax-M3.1-Flash"          # id as listed by GET /v1/models
+MINIMAX_MODEL = "MiniMax-M4"          # id as listed by GET /v1/models
 MINIMAX_ENV = "/home/box/.config/aura-build/minimax.env"
 # MiniMax list price is not pinned in this repo: cost_usd stays 0 unless AURA_MINIMAX_PRICE="in,cached,out" is set.
 MINIMAX_PRICE = tuple(float(x) for x in os.environ.get("AURA_MINIMAX_PRICE", "0,0,0").split(","))

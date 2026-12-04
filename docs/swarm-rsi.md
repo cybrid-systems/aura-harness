@@ -44,7 +44,7 @@ hook runs only when the window has `min_heldout` held-out tasks, as the gate req
 
 `AURA_LLM_PROVIDER=deepseek | minimax | glm | mixed | a,b` (`rsi/llm.py`, `PROVIDERS`). An unknown name raises.
 * `glm`: `glm-5.3-flash` on `open.bigmodel.cn/api/coding/paas/v4`. The key is read per request from `GLM_KEY_FILE` (default `~/.glm-key`). `AURA_GLM_MODEL/BASE_URL/MAX_OUT/PRICE` override the defaults.
-* `minimax`: `MiniMax-M3.1-Flash`. The key file and the base URL come from `minimax.env` (`AURA_MINIMAX_ENV`), so they match aura-scm-agents.
+* `minimax`: `MiniMax-M4`. The key file and the base URL come from `minimax.env` (`AURA_MINIMAX_ENV`), so they match aura-scm-agents.
 * `deepseek`: `deepseek-flash`, key from `DEEPSEEK_KEY_FILE`.
 
 `reasoning_effort` is sent only to DeepSeek. Keys are never cached, logged or written; `tests/test_localsearch.py` asserts this for GLM.
